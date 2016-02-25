@@ -22,6 +22,12 @@ Status: unclaimed
 
 The RISC-V driver model advocates that the SEE only exposes virtualized devices to the supervisor, but spike currently emulates real hardware devices.  The result is that the RISC-V Linux port contains HTIF code, which really shouldn't be there.
 
+## Framebuffer driver for Xilinx
+
+Status: see Martin Maas <maas@eecs.berkeley.edu>
+
+Building a frame buffer driver to use the Zedboard's HDMI output
+
 # Large Projects
 
 Projects in this list are expected to take more than a week.  Since beginning one of these projects is a big task, it would be best to synchronize with the mailing list to see if anyone else interested in is working on the project before attempting to start it on your own.
@@ -55,3 +61,9 @@ The Mesa OpenGL rendering library uses LLVM to optimize graphics routines.  We'd
 Status: unclaimed, see Palmer Dabbelt <palmer.dabbelt@eecs.berkeley.edu>
 
 There is no optimized BLAS for RISC-V, this looks like the best one to port.
+
+## FreeRTOS
+
+Status: some initial progress, ask Martin Maas <maas@eecs.berkeley.edu>
+
+We'd like to have a port of FreeRTOS for RISC-V.
